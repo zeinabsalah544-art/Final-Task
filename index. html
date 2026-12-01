@@ -1,0 +1,385 @@
+here<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دردشة الروبوتات - Final Task</title>
+
+<style>
+/* التنسيق العام */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef4fb;
+    color: #26364a;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.9;
+    transition: 0.4s;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* العنوان الرئيسي */
+header {
+    background: linear-gradient(135deg, #0a4d8c, #168aad);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 32px;
+    margin: 0 0 10px;
+}
+
+header p {
+    margin: 5px 0;
+}
+
+/* بيانات الطالبة */
+.student-info {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    border-right: 5px solid #168aad;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+/* الأقسام */
+.box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #0a4d8c;
+    border-right: 4px solid #168aad;
+    padding-right: 12px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #168aad;
+    margin-top: 25px;
+}
+
+p {
+    font-size: 17px;
+}
+
+/* الصورة */
+img {
+    width: 100%;
+    max-width: 700px;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* الجدول */
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    background: white;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #d5e1ec;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #0a4d8c;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f1f7fc;
+}
+
+tr:hover {
+    background: #e0f2fe;
+}
+
+/* المراجع */
+ul {
+    padding-right: 25px;
+}
+
+a {
+    color: #168aad;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* الأزرار التفاعلية */
+.buttons {
+    text-align: center;
+    margin: 25px 0;
+}
+
+button {
+    background: #0a4d8c;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #168aad;
+    transform: translateY(-2px);
+}
+
+/* رسالة الترحيب */
+#welcomeMessage {
+    text-align: center;
+    color: #0a4d8c;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    background: #0a4d8c;
+    color: white;
+    padding: 18px;
+    border-radius: 12px;
+    margin-top: 25px;
+}
+
+/* تغيير الخلفية */
+.dark-mode {
+    background: #172433;
+    color: #f1f5f9;
+}
+
+.dark-mode .box,
+.dark-mode .student-info {
+    background: #243447;
+    color: #f1f5f9;
+}
+
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode #welcomeMessage {
+    color: #72d2f2;
+}
+
+.dark-mode table {
+    background: #243447;
+    color: white;
+}
+
+.dark-mode tr:nth-child(even) {
+    background: #30465d;
+}
+
+.dark-mode tr:hover {
+    background: #3a5873;
+}
+
+.dark-mode th {
+    background: #12618d;
+}
+
+.dark-mode td {
+    border-color: #496078;
+}
+
+/* مناسب للموبايل */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .box {
+        padding: 16px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    button {
+        width: 90%;
+        margin: 7px auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+    <h1>دردشة الروبوتات 🤖</h1>
+    <p>رحلة داخل عالم الذكاء الاصطناعي وروبوتات المحادثة</p>
+</header>
+
+<div class="student-info">
+    <p><strong>الاسم:</strong> زينب صلاح علي البحيري</p>
+    <p><strong>السكشن:</strong> 68</p>
+    <p><strong>الرقم الجامعي:</strong> 2502834</p>
+    <p><strong>المقرر:</strong> تطبيقات الإنترنت والمنصات الإلكترونية</p>
+    <p><strong>التكليف:</strong> Final Task - CSS & JavaScript</p>
+</div>
+
+<!-- أزرار JavaScript -->
+<div class="buttons">
+    <button onclick="welcomeUser()">اضغط هنا للترحيب 👋</button>
+    <button onclick="changeBackground()">تغيير لون الخلفية 🌙</button>
+</div>
+
+<p id="welcomeMessage"></p>
+
+<div class="box">
+
+<h2>المقدمة</h2>
+
+<p>في السنوات الأخيرة أصبحت <strong>دردشة الروبوتات</strong> من أهم تطبيقات الذكاء الاصطناعي في حياتنا اليومية. فعندما ندخل إلى موقع شركة أو تطبيق بنك أو متجر إلكتروني، نجد نافذة محادثة ترد علينا فوراً وتقول: "مرحباً، كيف يمكنني مساعدتك؟"</p>
+
+<p>هذه النافذة ليست إنساناً، بل هي روبوت ذكي قادر على فهم أسئلتنا والرد علينا في ثوانٍ. لذلك أصبحت روبوتات الدردشة تستخدم في كل المجالات تقريباً، لأنها تعمل 24 ساعة بدون توقف، وتوفر الوقت والجهد على الإنسان.</p>
+
+<h2>عرض الموضوع</h2>
+
+<h3>ما هي دردشة الروبوتات؟</h3>
+
+<p>دردشة الروبوتات أو <b>Chatbot</b> هي برنامج ذكي يعتمد على <strong>الذكاء الاصطناعي ومعالجة اللغة الطبيعية</strong>، تم تصميمه ليحاكي المحادثة البشرية. فهو يستقبل سؤال المستخدم، ويحلله ويفهمه، ثم يبحث عن أفضل إجابة في قاعدة البيانات الخاصة به، ويرد عليه سواء كان نص أو صوت أو صورة.</p>
+
+<p>بدأت فكرة الروبوتات منذ عام 1966 مع أول روبوت اسمه ELIZA، ثم تطورت بشكل كبير حتى وصلنا اليوم إلى روبوتات مثل ChatGPT و Gemini و Copilot التي تستطيع كتابة المقالات وحل المسائل وترجمة النصوص وتلخيص الكتب.</p>
+
+<h3>كيف تعمل روبوتات الدردشة؟</h3>
+
+<p>تعمل روبوتات الدردشة من خلال 3 خطوات أساسية: <strong>الفهم</strong> حيث تحلل سؤال المستخدم، ثم <strong>البحث</strong> عن الإجابة في قاعدة البيانات، ثم <strong>الرد</strong> على المستخدم بشكل واضح وسريع. وكلما تحدث المستخدم مع الروبوت أكثر، كلما تعلم الروبوت أكثر وأصبحت إجاباته أدق.</p>
+
+<img src="chatbot.jpg" alt="دردشة الروبوتات">
+
+<h3>استخدامات روبوتات الدردشة</h3>
+
+<p>تستخدم روبوتات الدردشة في <strong>خدمة العملاء</strong> للرد على العملاء طوال اليوم، وفي <strong>التعليم</strong> لمساعدة الطلاب في الشرح وحل الواجبات، وفي <strong>الطب</strong> لحجز المواعيد والرد على استفسارات المرضى، وفي <strong>التجارة الإلكترونية</strong> لاقتراح المنتجات ومتابعة الطلبات، وفي <strong>البنوك</strong> لمعرفة الرصيد وتحويل الأموال.</p>
+
+<p>كما أنها تساعد الشركات في تقليل التكلفة، وتخدم عدد كبير من المستخدمين في نفس الوقت، وتحسن تجربة المستخدم بشكل كبير.</p>
+
+<h3>مميزات وعيوب روبوتات الدردشة</h3>
+
+<p>من مميزاتها أنها تعمل 24 ساعة، وردها سريع وفوري، وتتكلم بأكثر من لغة. ومن عيوبها أنها قد لا تفهم بعض الأسئلة المعقدة، ولا تشعر بمشاعر الإنسان، وقد تعطي إجابات خاطئة أحياناً إذا كانت البيانات غير صحيحة.</p>
+
+<h2>الجدول</h2>
+
+<div class="table-container">
+<table>
+<tr>
+<th>النوع</th>
+<th>الوصف</th>
+<th>مثال</th>
+<th>الاستخدام</th>
+</tr>
+
+<tr>
+<td>روبوت القواعد</td>
+<td>يرد بإجابات محددة مسبقاً</td>
+<td>روبوت الأسئلة الشائعة</td>
+<td>المواقع البسيطة</td>
+</tr>
+
+<tr>
+<td>روبوت الذكاء الاصطناعي</td>
+<td>يفهم ويتعلم من المحادثة</td>
+<td>ChatGPT - Gemini</td>
+<td>التعليم والكتابة</td>
+</tr>
+
+<tr>
+<td>روبوت الصوت</td>
+<td>يتعامل بالصوت بدل النص</td>
+<td>Siri - Alexa</td>
+<td>الهواتف والمنازل الذكية</td>
+</tr>
+
+<tr>
+<td>روبوت التجارة</td>
+<td>يساعد في الشراء ومتابعة الطلبات</td>
+<td>روبوت المتاجر الإلكترونية</td>
+<td>التسوق الإلكتروني</td>
+</tr>
+</table>
+</div>
+
+<h2>الخاتمة</h2>
+
+<p>في النهاية، نستنتج أن دردشة الروبوتات أصبحت من أهم الابتكارات التكنولوجية في العصر الحديث، لأنها سهلت التواصل بين الإنسان والآلة، ووفرت الوقت والجهد، وحسنت جودة الخدمات في كل المجالات.</p>
+
+<p>ومع التطور المستمر في الذكاء الاصطناعي، ستزداد قدرات هذه الروبوتات يوماً بعد يوم، وسيصبح دورها أكبر في حياتنا اليومية. لذلك يجب علينا أن نتعلم كيف نستخدمها بشكل صحيح ومسؤول، ونستفيد منها في تطوير أنفسنا ومجتمعنا.</p>
+
+<h2>المراجع واللينكات</h2>
+
+<ul>
+<li><a href="https://www.w3schools.com/html/">W3Schools - HTML Tutorial</a></li>
+<li><a href="https://developer.mozilla.org/en-US/docs/Learn/HTML">MDN - Learn HTML</a></li>
+<li><a href="https://www.ibm.com/think/topics/chatbots">IBM - What is a Chatbot?</a></li>
+<li><a href="https://openai.com/chatgpt">OpenAI - ChatGPT</a></li>
+<li><a href="https://gemini.google.com/">Google Gemini</a></li>
+</ul>
+
+</div>
+
+<footer>
+    تم إعداد هذا العمل بواسطة: زينب صلاح علي البحيري
+    <br>
+    سكشن 68 - 2502834
+</footer>
+
+</div>
+
+<script>
+// زر رسالة الترحيب
+function welcomeUser() {
+    document.getElementById("welcomeMessage").innerHTML =
+    "أهلاً وسهلاً بيك في صفحة دردشة الروبوتات 🤖 نتمنى لك تجربة ممتعة!";
+}
+
+// زر تغيير الخلفية
+function changeBackground() {
+    document.body.classList.toggle("dark-mode");
+}
+</script>
+
+</body>
+</html>
